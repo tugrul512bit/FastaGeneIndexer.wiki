@@ -1,4 +1,6 @@
-To test performance of sub-sequence query, a file with only 4 sequences is used (that is size of 4.9MB).
+To test performance of sub-sequence query, a file with only 4 sequences is used (that is size of 4.9MB ```yersinia_pestis_genomic.fna```).
+
+For FX8150 CPU (3.6GHz), minimum query latency is about 1 microsecond on average. 1000-length sub-sequence query bandwidth with multi-threaded access is 300-400 MB/s. 
 
 ```
 init: 89544565 nanoseconds    
