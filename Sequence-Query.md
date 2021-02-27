@@ -1,0 +1,14 @@
+Sequence queries are made with method ```getSequence```. It takes a single parameter as index of sequence. 0 means first sequence, N-1 means last sequence in N-sequence FASTA file.
+
+```cpp
+bool debug = true;
+FastaGeneIndexer cache("./data/influenza.fna", debug);
+
+std::cout << cache.getDescriptor(100) << std::endl;
+std::cout << cache.getSequence(100) << std::endl;
+```
+
+```
+gi|221327|gb|D13578|Influenza A virus (A/Kaizuka/2/65(H2N2)) gene for hemagglutinin, partial cds
+AATACAACACTACCTTTTCACAATGTCCACCCACTGACAATAGGTGAATGCCCCAAATATGTAAAATCGGAGAAATTGGTCTTAGCAACAGGACTAAGGAATGTTCCCCAGATTGAATCAAGAGGATTGTTTGGGGCAATAGCTGGCTTTATAGAAGGAGGATGGCAAGGAATGGTTGATGGTTGGTATGGATACCATCACAGCAATGACCAGGGATCAGGGTATGCAGCAGACAAAGAATCCACTCAAAAGGCATTTGATGGAATCACCAACAAGGTAAATTCTGTGATTGAAAAGATGAACACCCAATTTGAAGCTGTTGGGAAAGAATTCAATAATTTAGAGAAAAGACTGGAGAACTTGAACAAAAAGATGGAAGACGGGTTTCTAGATG
+```
