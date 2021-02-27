@@ -1,15 +1,18 @@
 With a 1.4GB test file (influenza.fna) and FX8150 (3.6GHz, no turbo):
 
 ```
-init: 19891234749 nanoseconds    
-sequence query (sequential-access latency benchmark, single thread): 19885696276 nanoseconds     
-(bandwidth = 65.41 MB/s)      (throughput = 24322.42 nanoseconds per iteration) 
+init: 20591756442 nanoseconds    
+sequence query (sequential-access latency benchmark, single thread): 20556579905 nanoseconds     
+(bandwidth = 63.28 MB/s)      (throughput = 25142.99 nanoseconds per iteration) 
 
-sub-sequence query (random-access latency benchmark, single thread): 32333849510 nanoseconds     
-(bandwidth = 40.23 MB/s)      (throughput = 39547.90 nanoseconds per iteration) 
+sequence query (sequential-access latency benchmark, multi thread): 3905752569 nanoseconds     
+(bandwidth = 333.04 MB/s)      (throughput = 4777.17 nanoseconds per iteration) 
 
-sub-sequence query (random-access latency benchmark, multi thread): 5175472017 nanoseconds     
-(bandwidth = 251.33 MB/s)      (throughput = 6330.18 nanoseconds per iteration)
+sequence query (random-access latency benchmark, single thread): 32844866933 nanoseconds     
+(bandwidth = 39.60 MB/s)      (throughput = 40172.93 nanoseconds per iteration) 
+
+equence query (random-access latency benchmark, multi thread): 5199542168 nanoseconds     
+(bandwidth = 250.17 MB/s)      (throughput = 6359.62 nanoseconds per iteration) 
 
 ```
 
@@ -45,7 +48,17 @@ int main(int argC, char** argV)
         }
 
         {
-        	CpuBenchmarker bench(byteCount,"sub-sequence query (random-access latency benchmark, single thread)",n);
+        	CpuBenchmarker bench(byteCount,"sequence query (sequential-access latency benchmark, multi thread)",n);
+
+			#pragma omp parallel for
+        	for(int i=0;i<n;i++)
+        	{
+        		std::string str = cache.getSequence(i);
+        	}
+        }
+
+        {
+        	CpuBenchmarker bench(byteCount,"sequence query (random-access latency benchmark, single thread)",n);
         	for(int i=0;i<n;i++)
         	{
             	auto f = [](const int & min, const int & max) {
@@ -60,7 +73,7 @@ int main(int argC, char** argV)
 
 
         {
-        	CpuBenchmarker bench(byteCount,"sub-sequence query (random-access latency benchmark, multi thread)",n);
+        	CpuBenchmarker bench(byteCount,"equence query (random-access latency benchmark, multi thread)",n);
 
 			#pragma omp parallel for
         	for(int i=0;i<n;i++)
