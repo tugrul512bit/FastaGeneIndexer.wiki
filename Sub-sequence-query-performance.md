@@ -48,7 +48,7 @@ bandwidth benchmark, random access, multi-threaded: 47639 nanoseconds
 Source:
 
 ```cpp
-#include "examples/FastaGeneIndexer.h"
+#include "FastaGeneIndexer.h"
 #include "CpuBenchmarker.h"
 #include <random>
 int main(int argC, char** argV)
