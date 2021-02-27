@@ -15,3 +15,24 @@ output:
 NC_003132.1 Yersinia pestis CO92 plasmid pPCP1, complete sequence
 GACAGTTATGGAAATTAAAATCCTGCACAAGCAGGGAATGAGTAGCCGGGCGATTGCCAGAGAACTGGGGATCTCCCGCAATACCGTTAAACGTTATTTG
 ```
+
+------
+
+if ```initDescriptorIndexMapping``` method is called, then sequences can be accessed by their descriptors:
+
+```cpp
+bool debug = true;
+FastaGeneIndexer cache("./data/influenza.fna", debug);
+cache.initDescriptorIndexMapping();
+std::cout << cache.getDescriptor(1) << std::endl;
+std::cout << cache.getSequenceByDescriptor(cache.getDescriptor(1),50,50) << std::endl;
+std::cout << cache.getSequence(1,50,50) << std::endl;
+```
+
+It doesn't skip duplicate descriptors and last duplicate's index is used instead:
+
+```
+gi|59292|gb|X53029|Influenza A virus (A/USSR/90/1977(H1N1)) genes for matrix proteins 1 and 2, genomic RNA
+CGTACGTTCTCTCTATCGTCCCGTCAGGCCCCCTCAAAGCCGAGATCGCA
+CGTACGTTCTCTCTATCGTCCCGTCAGGCCCCCTCAAAGCCGAGATCGCA
+```
