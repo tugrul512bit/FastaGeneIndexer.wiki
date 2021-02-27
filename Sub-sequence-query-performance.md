@@ -2,19 +2,44 @@ To test performance of sub-sequence query, a file with only 4 sequences is used 
 
 ```
 init: 89544565 nanoseconds    
-sub-sequence query (sequential-access latency benchmark, single thread): 5603564809 nanoseconds     (throughput = 1160.19 nanoseconds per iteration) 
-sub-sequence query (random-access latency benchmark, single thread): 5432723756 nanoseconds     (throughput = 1167.39 nanoseconds per iteration) 
-sub-sequence query (random-access latency benchmark, single thread): 81381852 nanoseconds     (throughput = 1157.55 nanoseconds per iteration) 
-sub-sequence query (random-access latency benchmark, single thread): 110422177 nanoseconds     (throughput = 1147.72 nanoseconds per iteration) 
-sub-sequence query (random-access latency benchmark, single thread): 10972431 nanoseconds     (throughput = 1141.53 nanoseconds per iteration) 
-bandwidth benchmark, sequential access, multi-threaded: 16096582 nanoseconds     (bandwidth = 289.11 MB/s)      (throughput = 3459.40 nanoseconds per iteration) 
-bandwidth benchmark, sequential access, multi-threaded: 166062 nanoseconds     (bandwidth = 423.37 MB/s)      (throughput = 2372.31 nanoseconds per iteration) 
-bandwidth benchmark, sequential access, multi-threaded: 346675 nanoseconds     (bandwidth = 277.52 MB/s)      (throughput = 3611.20 nanoseconds per iteration) 
-bandwidth benchmark, sequential access, multi-threaded: 62097 nanoseconds     (bandwidth = 154.79 MB/s)      (throughput = 6899.67 nanoseconds per iteration) 
-bandwidth benchmark, random access, multi-threaded: 15461473 nanoseconds     (bandwidth = 300.99 MB/s)      (throughput = 3322.90 nanoseconds per iteration) 
-bandwidth benchmark, random access, multi-threaded: 157730 nanoseconds     (bandwidth = 445.73 MB/s)      (throughput = 2253.29 nanoseconds per iteration) 
-bandwidth benchmark, random access, multi-threaded: 209482 nanoseconds     (bandwidth = 459.28 MB/s)      (throughput = 2182.10 nanoseconds per iteration) 
-bandwidth benchmark, random access, multi-threaded: 47639 nanoseconds     (bandwidth = 201.77 MB/s)      (throughput = 5293.22 nanoseconds per iteration) 
+sub-sequence query (sequential-access latency benchmark, single thread): 5603564809 nanoseconds     
+(throughput = 1160.19 nanoseconds per iteration) 
+
+sub-sequence query (random-access latency benchmark, single thread): 5432723756 nanoseconds     
+(throughput = 1167.39 nanoseconds per iteration) 
+
+sub-sequence query (random-access latency benchmark, single thread): 81381852 nanoseconds     
+(throughput = 1157.55 nanoseconds per iteration) 
+
+sub-sequence query (random-access latency benchmark, single thread): 110422177 nanoseconds     
+(throughput = 1147.72 nanoseconds per iteration) 
+
+sub-sequence query (random-access latency benchmark, single thread): 10972431 nanoseconds     
+(throughput = 1141.53 nanoseconds per iteration) 
+
+bandwidth benchmark, sequential access, multi-threaded: 16096582 nanoseconds     
+(bandwidth = 289.11 MB/s)      (throughput = 3459.40 nanoseconds per iteration) 
+
+bandwidth benchmark, sequential access, multi-threaded: 166062 nanoseconds     
+(bandwidth = 423.37 MB/s)      (throughput = 2372.31 nanoseconds per iteration) 
+
+bandwidth benchmark, sequential access, multi-threaded: 346675 nanoseconds     
+(bandwidth = 277.52 MB/s)      (throughput = 3611.20 nanoseconds per iteration) 
+
+bandwidth benchmark, sequential access, multi-threaded: 62097 nanoseconds     
+(bandwidth = 154.79 MB/s)      (throughput = 6899.67 nanoseconds per iteration) 
+
+bandwidth benchmark, random access, multi-threaded: 15461473 nanoseconds     
+(bandwidth = 300.99 MB/s)      (throughput = 3322.90 nanoseconds per iteration) 
+
+bandwidth benchmark, random access, multi-threaded: 157730 nanoseconds     
+(bandwidth = 445.73 MB/s)      (throughput = 2253.29 nanoseconds per iteration) 
+
+bandwidth benchmark, random access, multi-threaded: 209482 nanoseconds     
+(bandwidth = 459.28 MB/s)      (throughput = 2182.10 nanoseconds per iteration) 
+
+bandwidth benchmark, random access, multi-threaded: 47639 nanoseconds     
+(bandwidth = 201.77 MB/s)      (throughput = 5293.22 nanoseconds per iteration) 
 
 ```
 
