@@ -3,6 +3,8 @@
 
 ```cpp
 FastaGeneIndexer cache("./data/yersinia_pestis_genomic.fna");
+
+// getting 100 nucleotide symbols from fourth(index=3) sequence, starting at its 101th (index=100) symbol
 std::cout << cache.getSequence(3,100,100) << std::endl;
 ```
 
