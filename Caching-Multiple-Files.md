@@ -51,8 +51,8 @@ Below program caches only the 3.2GB file (in 2 minutes 42 seconds) using 1300 MB
 
 ```cpp
 
-#include "examples/FastaGeneIndexer.h"
-#include "CpuBenchmarker.h"
+#include "FastaGeneIndexer.h"
+#include "lib/CpuBenchmarker.h"
 #include <random>
 
 
