@@ -15,16 +15,16 @@ int main(int argC, char** argV)
     	for(int i=0;i<4;i++)
     	{
 
-			bool debug = true;
+	  bool debug = true;
 
-			if(i==0)
-				cache[i] = FastaGeneIndexer("./data/influenza.fna", debug); // 1.4GB
-			else if(i==1)
-				cache[i] = FastaGeneIndexer("./data/influenza.faa", debug); // 0.5 GB
-			else if(i==2)
-				cache[i] = FastaGeneIndexer("./data/vertebrate_mammalian_genomic.fna", debug); // 1.0 GB
-			else if(i==3)
-				cache[i] = FastaGeneIndexer("./data/homo_sapiens_chromosome.fa", debug); // 3.2GB
+	  if(i==0)
+		cache[i] = FastaGeneIndexer("./data/influenza.fna", debug); // 1.4GB
+	  else if(i==1)
+		cache[i] = FastaGeneIndexer("./data/influenza.faa", debug); // 0.5 GB
+	  else if(i==2)
+		cache[i] = FastaGeneIndexer("./data/vertebrate_mammalian_genomic.fna", debug); // 1.0 GB
+	  else if(i==3)
+		cache[i] = FastaGeneIndexer("./data/homo_sapiens_chromosome.fa", debug); // 3.2GB
     	}
 
     	for(int i=0;i<4;i++)
