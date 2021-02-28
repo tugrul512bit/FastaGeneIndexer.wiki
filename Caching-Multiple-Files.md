@@ -5,7 +5,6 @@ Below program encodes and caches 4 files (in 4 minutes and 13 seconds) and print
 ```cpp
 #include "FastaGeneIndexer.h"
 #include "lib/CpuBenchmarker.h"
-#include <random>
 
 
 int main(int argC, char** argV)
@@ -53,7 +52,6 @@ Below program caches only the 3.2GB file (in 2 minutes 42 seconds) using 1300 MB
 
 #include "FastaGeneIndexer.h"
 #include "lib/CpuBenchmarker.h"
-#include <random>
 
 
 int main(int argC, char** argV)
